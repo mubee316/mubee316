@@ -1,74 +1,44 @@
-<h1 align="center">Hi, I'm Mubarak Olalekan 👋</h1>
-<p align="center">
-  <b>Frontend / Full-Stack Developer</b> based in Lagos, Nigeria.<br/>
-  I build production web applications — marketplaces, social platforms,
-  fintech tools, and everything in between.
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
+  <img alt="Mubarak Olalekan, software engineer, frontend-focused. React, Next.js, TypeScript." src="assets/banner-light.png">
+</picture>
 
-<p align="center">
-  <a href="mailto:mubarakolalekan316@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/mubarak-olalekan-106a20304/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://muba-portfolio316.vercel.app"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-</p>
+**I build the parts of a web product where people sign in, pay, and trust you with their data.**
+
+About 2 years shipping production React, Next.js and TypeScript: Paystack and Interswitch payments, auth flows, admin dashboards, and security fixes on live sites. Comfortable on Node.js, Express, Postgres and Firebase when a feature needs the backend too.
+
+[Portfolio](https://mubarak-olalekan.vercel.app) · [LinkedIn](https://www.linkedin.com/in/mubarak-olalekan) · [Email](mailto:mubarakolalekan316@gmail.com) · [Résumé](https://mubarak-olalekan.vercel.app/Mubarak_Olalekan_CV.pdf)
 
 ---
 
-### 🔨 What I'm Building
+### Selected work
 
-**WorkLink** — A full-stack Nigerian skilled labour marketplace
-connecting customers with verified artisans.
-Built with React, Node.js, Firebase, and Interswitch payment integration.
-🔗 [work-link-three.vercel.app](https://work-link-three.vercel.app)
+| Project | What it is | What I built | Links |
+| --- | --- | --- | --- |
+| **CheckEdgar** | Nigerian media and events platform | I own the frontend: a React admin panel with four content editors, a Next.js public site, and live-event ticketing (35-seat map, Paystack checkout, door check-in). Raised the reader template's Lighthouse score from 43 to 62. | [Site](https://checkedgar.com) · private repo |
+| **WorkLink** | Marketplace for skilled artisans | End to end: NIN-verified onboarding, Interswitch checkout and payouts, real-time chat over WebSockets, artisan matching with the Anthropic API. | [Live](https://work-link-three.vercel.app) · [Code](https://github.com/mubee316/WorkLink) |
+| **Recruit RLS** | Recruitment screening app | The database decides who sees what: every rule enforced by Supabase Row Level Security and Postgres column privileges, and covered by tests. | [Live](https://supabase-rls-recruitment.vercel.app) · [Code](https://github.com/mubee316/supabase-rls-recruitment) |
+| **School fee system** | Fee management for a school | Money rules live in Postgres: amounts in kobo, immutable payments, gapless receipt numbers, audit triggers. Next.js front end. | [Code](https://github.com/mubee316/fee-management-system) |
+| **Alafia** | AI health companion | Health assistant and symptom checker on the Anthropic API, medicine search, and a consultant directory with real-time messaging. | [Live](https://alafia-xi.vercel.app) · [Code](https://github.com/mubee316/Alafia) |
 
----
+### Experience
 
-### 💼 Currently Working At
+| Role | Company | Dates |
+| --- | --- | --- |
+| Frontend Developer (contract) | CheckEdgar | Aug 2026 – now |
+| Frontend Developer (contract) | Crystalveey: sole frontend engineer on six production sites | Nov 2025 – Jul 2026 |
+| Frontend Developer (contract) | Chanor: voice-first banking app, web and React Native | Oct 2025 – Dec 2025 |
+| Frontend Developer, intern to full-time | VibesMeet: social app feed, stories, sign-in | Dec 2024 – Mar 2026 |
 
-**VibesMeet Ltd** — Building core social features including
-feeds, stories, likes, comments, and authentication systems.
+At Crystalveey I inherited six live Next.js and Firebase sites, cleaned leaked keys out of git history, locked down Firestore and Storage rules, and patched CVE-2025-29927. [Read how I prioritised the fixes →](https://mubarak-olalekan.vercel.app/notes/cleaning-up-six-production-sites)
 
-**Crystalveey** *(Contract)* — Maintaining and extending
-three live Next.js 14 production platforms.
+### Stack
 
----
+- **Frontend:** TypeScript, React, Next.js, React Native, Tailwind CSS, Redux Toolkit
+- **Backend:** Node.js, Express, REST APIs, Postgres, Supabase, Firebase
+- **Payments and AI:** Paystack, Interswitch, Anthropic API
+- **Security:** auth flows, database access rules, secret rotation, dependency patching. ISC2 Certified in Cybersecurity (CC).
 
-### 💻 What I Do
+### Open to
 
-- Build full-stack web applications with **React**, **Next.js**, **TypeScript**, and **Node.js**
-- Integrate African payment gateways — **Interswitch** and **Paystack** — in production
-- Ship and maintain **live production apps** on Vercel and Render
-- Debug critical production issues — crashes, CVE vulnerabilities, dependency conflicts
-- Collaborate with designers to implement pixel-perfect UI from **Figma** mockups
-
----
-
-### 🛠️ Tech Stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,nodejs,express,firebase,tailwind,redux,vite,figma,git" />
-</p>
-
----
-
-### 💳 Speciality
-
-Production-level African payment integrations —
-**Interswitch** and **Paystack** — including checkout flows,
-payout logic, and financial transaction UI.
-
----
-
-### 📈 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mubee316&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
-</p>
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=mubee316&theme=tokyonight" alt="GitHub Streak" />
-</p>
-
----
-
-### 🌍 Open To
-
-Remote work and international contracts · UTC+1 · Strong overlap with European teams
+Full-time or contract roles, remote or hybrid/on-site in Lagos. Based in Nigeria, UTC+1. The fastest way to reach me is [email](mailto:mubarakolalekan316@gmail.com).
